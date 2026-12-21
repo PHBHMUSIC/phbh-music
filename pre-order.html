@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#050505">
+  <title>Pre-Order ASCENSION PROTOCOL | PHBH MUSIC</title>
+  <link rel="stylesheet" href="css/style.css?v=20260926">
+  <style>
+    body{background:#050505;color:#f4f4f2;margin:0;font:16px/1.5 Arial,sans-serif}
+    .order-shell{width:min(990px,calc(100% - 32px));margin:0 auto;padding:24px 0 64px}
+    .order-back,.order-privacy{color:#f4f4f2;text-underline-offset:4px}
+    .order-layout{display:grid;grid-template-columns:minmax(0, .9fr) minmax(0, 1fr);gap:clamp(20px,5vw,56px);margin-top:24px;align-items:start}
+    .order-cover{display:block;width:100%;height:auto;border:1px solid #242424}
+    .order-panel{background:#0b0b0b;border:1px solid #242424;padding:clamp(18px,4vw,36px);min-width:0}
+    .order-panel h1{font-size:clamp(26px,4.7vw,48px);letter-spacing:-.04em;line-height:1;margin:8px 0;overflow-wrap:anywhere}
+    .order-kicker{color:#b4b4b4;font-size:12px;letter-spacing:.13em;text-transform:uppercase}
+    .order-panel form{display:grid;gap:12px}
+    .order-panel label{display:grid;gap:4px}
+    .order-panel input{box-sizing:border-box;width:100%;min-height:44px;background:#050505;border:1px solid #666;color:inherit;font:inherit;padding:8px 12px}
+    .order-panel input:focus-visible,.order-panel button:focus-visible,.order-shell a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+    .order-panel button{cursor:pointer;background:#c90919;color:#fff;padding:12px;min-height:44px;border:0;font:700 14px Arial,sans-serif}
+    .order-panel button[disabled]{background:#363636;color:#eee;cursor:not-allowed}
+    .order-note{font-size:14px;color:#c2c2c2;margin:0}
+    @media(max-width:680px){.order-layout{grid-template-columns:1fr}.order-cover{width:min(100%,290px)}}
+  </style>
+</head>
+<body>
+  <main class="order-shell">
+    <a class="order-back" href="index.html#releases">← Back to Releases</a>
+    <div class="order-layout">
+      <img class="order-cover" src="assets/ascension-protocol-cover.webp" alt="ASCENSION PROTOCOL album cover" width="600" height="600">
+      <section class="order-panel" aria-labelledby="order-title">
+        <p class="order-kicker">BRUSS·MANN / Debut album</p>
+        <h1 id="order-title">ASCENSION PROTOCOL</h1>
+        <p>A STATE OF MIND<br><time datetime="2027-01-31">January 31, 2027</time></p>
+        <p><strong>Pressed CD</strong><br><strong>Pre-order special: €19.90 per CD</strong><br>Regular price: €24.90 per CD</p>
+        <p id="order-terms">Send a non-binding pre-order request. No payment is taken here. PHBH MUSIC will confirm availability, delivery details and any shipping costs by email before you pay.</p>
+        
+        <form method="post" action="https://form.taxi/s/tb6ocfuj" aria-describedby="order-terms order-privacy">
+          <input type="text" name="_honeypot" hidden tabindex="-1" autocomplete="off">
+          <label>Full name <input name="name" autocomplete="name" required maxlength="100"></label>
+          <label>Email address <input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+          <label>Quantity <input type="number" name="quantity" min="1" step="1" value="1" required></label>
+          <p class="order-note" id="order-privacy">Your request is processed by Form.taxi and forwarded to PHBH MUSIC by email. <a class="order-privacy" href="privacy.html">Privacy notice</a></p>
+          <button type="submit">Send pre-order request</button>
+        </form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
